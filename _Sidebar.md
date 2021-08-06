@@ -1,6 +1,9 @@
-**Developer's Guide**
-Install
-Start
-FAQ
+**Developer's getting Started**
+* Install
+* Start
+* Architecture
+* FAQ
+
+**Programming**
 * Sockets
   * Events
