@@ -1,5 +1,5 @@
 **Developer's getting Started**
-* [https://github.com/tylp/memo-draw/wiki/Installation](https://github.com/tylp/memo-draw/wiki/Installation)
+* [Installation](https://github.com/tylp/memo-draw/wiki/Installation)
 * Architecture
 * FAQ
 
