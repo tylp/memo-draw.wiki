@@ -1,6 +1,5 @@
 **Developer's getting Started**
-* Install
-* Start
+* Installation
 * Architecture
 * FAQ
 
