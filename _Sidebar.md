@@ -6,4 +6,4 @@
 
 **Programming**
 * Sockets
-  * Events
+  * [Events](https://github.com/tylp/memo-draw/wiki/Sockets-Events)
